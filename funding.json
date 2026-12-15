@@ -1,23 +1,5 @@
 [
   {
-    "title": "Small Grants Programme 2026",
-    "funder": "Lloyd's Register Foundation",
-    "type": "Foundation",
-    "regions": "Worldwide, mostly outside the UK",
-    "sectors": [
-      "Safety",
-      "Risk Evidence",
-      "Education"
-    ],
-    "eligible": "Registered organisations, including charities, NGOs and social enterprises; not individuals",
-    "award": "Up to GBP 10,000",
-    "deadline": "2026-12-14",
-    "url": "https://www.lrfoundation.org.uk/news/small-grants-programme-2026",
-    "kelly_fit": "Kelly's years with MAG in mine action give her a strong grasp of safety and risk work, useful for framing a focused small-grant bid.",
-    "checked": "2026-12-13",
-    "new": false
-  },
-  {
     "title": "NED grants to nongovernmental organisations (January 2027 round)",
     "funder": "National Endowment for Democracy (NED)",
     "type": "Institutional donor",
@@ -33,7 +15,7 @@
     "deadline": "2027-01-27",
     "url": "https://ned.org/apply-for-grant/en",
     "kelly_fit": "Kelly has managed NED-funded work as IRI's Resident Program Director in South-East Asia, so she knows what NED reviewers look for.",
-    "checked": "2026-12-13",
+    "checked": "2026-12-15",
     "new": false
   }
 ]
