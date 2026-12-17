@@ -1,5 +1,22 @@
 [
   {
+    "title": "Global Mine Action Programme 4 (GMAP4) call for proposals",
+    "funder": "Foreign, Commonwealth & Development Office (FCDO)",
+    "type": "Institutional donor",
+    "regions": "Afghanistan, Cambodia, Laos, Lebanon, Myanmar, Somalia, Ukraine, Zimbabwe",
+    "sectors": [
+      "Mine Action",
+      "Humanitarian"
+    ],
+    "eligible": "Legally constituted not-for-profit organisations, including NGOs and organisations based in low and middle income countries; consortia welcome, local delivery partners expected",
+    "award": "Up to GBP 20.75 million in total, across 3 country packages",
+    "deadline": "2027-01-22",
+    "url": "https://www.gov.uk/international-development-funding/global-mine-action-programme-4-gmap4",
+    "kelly_fit": "Kelly worked for MAG in Myanmar and managed a USD 1 million mine action project, so she knows the sector, the donors and the countries in this call.",
+    "checked": "2026-12-17",
+    "new": true
+  },
+  {
     "title": "NED grants to nongovernmental organisations (January 2027 round)",
     "funder": "National Endowment for Democracy (NED)",
     "type": "Institutional donor",
@@ -15,7 +32,7 @@
     "deadline": "2027-01-27",
     "url": "https://ned.org/apply-for-grant/en",
     "kelly_fit": "Kelly has managed NED-funded work as IRI's Resident Program Director in South-East Asia, so she knows what NED reviewers look for.",
-    "checked": "2026-12-15",
+    "checked": "2026-12-17",
     "new": false
   }
 ]
