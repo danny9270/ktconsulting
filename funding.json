@@ -13,7 +13,7 @@
     "deadline": "2027-01-22",
     "url": "https://www.gov.uk/international-development-funding/global-mine-action-programme-4-gmap4",
     "kelly_fit": "Kelly worked for MAG in Myanmar and managed a USD 1 million mine action project, so she knows the sector, the donors and the countries in this call.",
-    "checked": "2026-12-19",
+    "checked": "2026-12-23",
     "new": false
   },
   {
@@ -32,7 +32,25 @@
     "deadline": "2027-01-27",
     "url": "https://ned.org/apply-for-grant/en",
     "kelly_fit": "Kelly has managed NED-funded work as IRI's Resident Program Director in South-East Asia, so she knows what NED reviewers look for.",
-    "checked": "2026-12-19",
+    "checked": "2026-12-23",
     "new": false
+  },
+  {
+    "title": "2026 Democracy and Human Rights call for proposals, Philippines (EuropeAid/185824)",
+    "funder": "European Union",
+    "type": "Institutional donor",
+    "regions": "Philippines",
+    "sectors": [
+      "Democracy",
+      "Human Rights",
+      "Civil Society"
+    ],
+    "eligible": "Civil society organisations; concept notes first. See the call guidelines on the EU Funding & Tenders portal for applicant and partner rules",
+    "award": "About EUR 1.8 million in total",
+    "deadline": "2027-01-29",
+    "url": "https://www.eeas.europa.eu/delegations/philippines/2026-democracy-and-human-rights-call-proposals-philippines_en",
+    "kelly_fit": "Kelly has managed EU-funded civil society grants at DanChurchAid and democracy and governance work at IRI in South-East Asia.",
+    "checked": "2026-12-23",
+    "new": true
   }
 ]
