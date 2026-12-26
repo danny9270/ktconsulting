@@ -84,3 +84,18 @@ footer.site { border-top: 1px solid var(--line); background: var(--surface); fon
 footer.site a { color: inherit; }
 footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 24px; }
 @media (max-width: 480px) { main { padding-block: 36px 48px; } }
+.sources { margin-top: 32px; font-size: .9rem; color: var(--muted, inherit); }
+.sources ol { padding-left: 1.2em; }
+.sources li { margin-bottom: 6px; }
+/* Insights index: newest article featured, earlier ones listed quietly underneath */
+.latest { margin-top: 40px; }
+.post.featured { border: 0; border-top: 4px solid var(--accent); padding: 32px; gap: 14px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+.post.featured h2 { font-size: clamp(1.6rem, 3.2vw, 2.3rem); line-height: 1.1; }
+.post.featured p { font-size: 1.1rem; max-width: 62ch; }
+.post.featured .meta { border-top: 0; padding-top: 4px; }
+.badge { display: inline-block; background: var(--accent); color: var(--accent-ink); border-radius: 3px; padding: 1px 8px; margin-right: 6px; }
+.past-h { margin-top: 48px; font-size: 1.1rem; color: var(--muted); }
+.posts.past { margin-top: 12px; grid-template-columns: 1fr; gap: 0; }
+.posts.past .post { background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 18px 0; gap: 6px; }
+.posts.past .post h2 { font-size: 1.1rem; }
+.posts.past .post .meta { border-top: 0; padding-top: 0; }
