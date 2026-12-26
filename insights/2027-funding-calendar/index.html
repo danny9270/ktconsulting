@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027 Funding Calendar for NGOs: Deadlines and When to Start | KT Consulting</title>
+<meta name="description" content="A free 2027 funding calendar for NGOs: confirmed deadlines for NED, EU, UK and other donors, the usual timing of annual calls, and when to start preparing each bid.">
+<link rel="canonical" href="https://ktconsulting.co/insights/2027-funding-calendar/">
+<meta property="og:title" content="2027 funding calendar for NGOs | KT Consulting">
+<meta property="og:description" content="The big 2027 deadlines for NGOs and when to start preparing, from NED and the EU to embassy small grants.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ktconsulting.co/insights/2027-funding-calendar/">
+<meta property="og:site_name" content="KT Consulting">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://ktconsulting.co/kelly-tsanova.jpg">
+<meta property="og:image:alt" content="Kelly Tsanova, KT Consulting">
+<meta name="twitter:card" content="summary">
+<meta name="robots" content="index, follow">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "2027 funding calendar for NGOs", "inLanguage": "en-GB", "author": {"@type": "Person", "@id": "https://ktconsulting.co/#kelly", "name": "Kelly Tsanova", "url": "https://ktconsulting.co/#about"}, "publisher": {"@id": "https://ktconsulting.co/#business"}, "datePublished": "2027-01-02", "url": "https://ktconsulting.co/insights/2027-funding-calendar/"}</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#2f6f62">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="/insights/insights.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/"><img class="logo logo-light" src="/kt-mark.svg" alt="" width="34" height="34"><img class="logo logo-dark" src="/kt-mark-dark-bg.svg" alt="" width="34" height="34"><span>KT Consulting</span></a>
+    <nav aria-label="Main">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="/#opportunities">Funding calls</a>
+      <a href="/insights/" aria-current="page">Insights</a>
+      <a href="/#about">About</a>
+      <a href="/#contact" class="cta">Book a call</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="tool-page">
+    <a class="eyebrow" href="/insights/" style="text-decoration:none">Free tool · Insights</a>
+    <h1>2027 funding calendar for NGOs</h1>
+    <p class="lede">The big deadlines I'm watching for 2027, the usual timing of annual calls that haven't been announced yet, and when to start preparing each bid.</p>
+    <div class="byline"><img src="/kelly-tsanova.jpg" alt="" width="44" height="44"><span><strong>Kelly Tsanova</strong>Checked 26 December 2026 · updated as calls are announced</span></div>
+    <div class="callout"><p><strong>When to start:</strong> I count back eight weeks from a deadline. That gives two weeks to decide whether to bid and agree partners, four weeks to write, and two weeks for the budget, reviews and sign-off. For a big consortium bid, add more.</p></div>
+    <div class="legend"><span><span class="pill confirmed">Confirmed</span> date published by the donor</span><span><span class="pill expected">Expected</span> based on past years or an announced plan</span><span><span class="pill watch">Watch</span> news that may change funding</span></div>
+    <p class="btns noprint"><a class="btn ghost" href="#" id="ics">Add confirmed dates to your calendar (.ics)</a> <a class="btn ghost" href="/insights/which-donors-fit-you/">Which donors fit you?</a></p>
+
+    <div id="cal"></div>
+
+    <h2>No fixed date yet</h2>
+    <p>These run every year, or are planned for 2027, but each country or round sets its own dates. Check their pages early in the year.</p>
+    <div id="nodate"></div>
+
+    <div class="cta-box noprint">
+      <p><strong>Three deadlines in the same month?</strong> I can help you decide which to bid for, write or review the proposal, and get the budget right.</p>
+      <p class="btns"><a class="btn primary" href="/#contact">Book a call</a><a class="btn ghost" href="/#opportunities">See current funding calls</a></p>
+    </div>
+    <p>Want calls like these in your inbox? <a href="/insights/which-donors-fit-you/#watch">Sign up for South-East Asia Funding Watch</a>, free.</p>
+    <p class="sources">Dates come from each donor's own page, linked in each entry, as of 26 December 2026. Deadlines can move, so always check the donor's page before you plan around them. New calls from the <a href="/#opportunities">funding calls</a> page are added automatically.</p>
+  </div>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>© <span id="year">2026</span> KT Consulting · <a class="em" href="/#contact">kelly [at] ktconsulting.co</a></span>
+    <a href="/#privacy">Privacy notice</a>
+  </div>
+</footer>
+<script>
+const EMAIL = ["kelly", "ktconsulting.co"].join("@");
+document.querySelectorAll("a.em").forEach(a => { a.textContent = EMAIL; a.href = "mailto:" + EMAIL; });
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// status: confirmed | expected | watch. date = exact day (YYYY-MM-DD); month = 1-12 when only the month is known.
+// "prep: true" shows a start-by date eight weeks before. Keep each note short and checked against the link.
+const EVENTS = [
+  { date: "2027-01-03", status: "watch", title: "New US Congress sits", funder: "United States", note: "Democratic majorities in both chambers; Congress controls foreign aid budgets.", url: "/insights/us-politics-and-ngo-funding-2027/" },
+  { date: "2027-01-22", status: "confirmed", prep: true, title: "Global Mine Action Programme 4 (GMAP4)", funder: "UK FCDO", note: "Up to GBP 20.75 million across three country packages, including Cambodia, Laos and Myanmar.", url: "https://www.gov.uk/international-development-funding/global-mine-action-programme-4-gmap4" },
+  { date: "2027-01-27", status: "confirmed", prep: true, title: "NED grants, January round", funder: "National Endowment for Democracy", note: "For NGOs working in countries that are not established democracies.", url: "https://ned.org/apply-for-grant/en" },
+  { date: "2027-01-29", status: "confirmed", prep: true, title: "EU democracy and human rights call, Philippines", funder: "European Union", note: "About EUR 1.8 million in total; concept notes first.", url: "https://www.eeas.europa.eu/delegations/philippines/2026-democracy-and-human-rights-call-proposals-philippines_en" },
+  { date: "2027-02-01", status: "expected", title: "Norad call for Norwegian civil society organisations opens", funder: "Norway", note: "Forecast to open on 1 February, with a deadline before the summer. For Norwegian organisations and their partners.", url: "https://www.developmentaid.org/grants/view/1857224/call-for-proposals-for-civil-society-organisations-in-february-2027" },
+  { month: 2, when: "Mid-Feb", status: "expected", title: "Japan grassroots grants (GGP), Thailand", funder: "Embassy of Japan", note: "The Bangkok embassy's deadline has been in mid-February. Each embassy sets its own dates.", url: "https://www.th.emb-japan.go.jp/itpr_en/ggp.html" },
+  { date: "2027-03-19", status: "watch", title: "US temporary funding measure ends", funder: "United States", note: "Expect much clearer news on 2027 US foreign aid levels around this date.", url: "/insights/us-politics-and-ngo-funding-2027/" },
+  { date: "2027-05-28", status: "confirmed", prep: true, title: "NED grants, May round", funder: "National Endowment for Democracy", note: "The second of NED's 2027 deadlines.", url: "https://ned.org/apply-for-grant/en" },
+  { month: 6, when: "Mid-2027", status: "expected", title: "UN Trust Fund to End Violence against Women, next call", funder: "UN Women", note: "No call in 2026; the next is expected in mid-2027. Priority to women's rights, women-led and small organisations.", url: "https://untf.unwomen.org/en/grant-giving/call-for-proposals" },
+  { month: 9, when: "Sep–Dec", status: "expected", title: "EU delegation calls for civil society, South-East Asia", funder: "European Union", note: "In 2026 these were published in September, with concept notes due from 30 October (Vietnam) to 11 December (Cambodia). Line up partners over the summer.", url: "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home" },
+  { month: 12, when: "Mid-Dec", status: "expected", title: "Taiwan Foundation for Democracy, international grants", funder: "TFD", note: "The last round closed on 15 December 2026. Mostly USD 3,000 to 20,000.", url: "https://www.tfd.org.tw/en/grants/application" },
+];
+const NODATE = [
+  { title: "UN Democracy Fund (UNDEF)", note: "One application window a year; USD 100,000 to 300,000 for two-year projects, mostly for local civil society.", url: "https://www.un.org/democracyfund/apply-for-funding" },
+  { title: "Sweden (Sida): call for civil society partners", note: "A larger open call is planned for 2027, with agreements starting in 2028.", url: "https://www.sida.se/en/for-partners/civil-society-organisations" },
+  { title: "Australia's Direct Aid Program", note: "Rounds are set by each embassy. The Philippines round for 2026–27 closed on 20 December 2026.", url: "https://philippines.embassy.gov.au/mnla/DAPsite1301010.html" },
+  { title: "Canada Fund for Local Initiatives", note: "Yearly calls by embassy, including ASEAN, Indonesia and Timor-Leste, the Philippines and Vietnam.", url: "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/index.aspx?lang=eng" },
+  { title: "Switzerland (SDC) project funding", note: "No open call: talk to the Swiss office in your country about its programme.", url: "https://www.deza.eda.admin.ch/en/contributions-to-non-governmental-organisations" },
+];
+const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const esc = t => String(t ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const safeUrl = u => /^(https:\/\/|\/)/.test(u || "") ? u : "#";
+const day = d => new Date(d + "T00:00:00");
+const fmt = (d, o) => d.toLocaleDateString("en-GB", o || { day: "numeric", month: "short" });
+const today = new Date(); today.setHours(0, 0, 0, 0);
+
+function render(events) {
+  const byMonth = Array.from({ length: 12 }, () => []);
+  events.forEach(e => byMonth[e.date ? day(e.date).getMonth() : e.month - 1].push(e));
+  byMonth.forEach(l => l.sort((a, b) => (a.date || "9") < (b.date || "9") ? -1 : 1));
+  document.getElementById("cal").innerHTML = byMonth.map((list, m) => {
+    const past = new Date(2027, m + 1, 0) < today;
+    const rows = list.length ? list.map(e => {
+      const when = e.date ? fmt(day(e.date)) : e.when;
+      let prep = "";
+      if (e.prep && e.date) {
+        const start = day(e.date); start.setDate(start.getDate() - 56);
+        prep = start <= today ? `<span class="prep late">Short on time: start now</span>` : `<span class="prep">Start by ${fmt(start, { day: "numeric", month: "short", year: "numeric" })}</span>`;
+      }
+      const closed = e.date && day(e.date) < today ? ' <span class="pill">Closed</span>' : "";
+      return `<div class="ev"><span class="when">${esc(when)}</span><div class="what"><strong><a href="${esc(safeUrl(e.url))}">${esc(e.title)}</a></strong><span><span class="pill ${esc(e.status)}">${esc(e.status)}</span>${closed} ${esc(e.funder)}. ${esc(e.note)}</span>${prep}</div></div>`;
+    }).join("") : `<div class="ev"><span class="when">–</span><div class="what"><span>Nothing confirmed yet. A good month to prepare for what's next.</span></div></div>`;
+    return `<section class="month${past ? " past" : ""}"><h3>${MONTHS[m]} 2027</h3>${rows}</section>`;
+  }).join("");
+  document.getElementById("nodate").innerHTML = NODATE.map(e => `<div class="ev"><span class="when">Any time</span><div class="what"><strong><a href="${esc(safeUrl(e.url))}">${esc(e.title)}</a></strong><span>${esc(e.note)}</span></div></div>`).join("");
+}
+
+function ics(events) {
+  const stamp = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
+  const ymd = d => d.replace(/-/g, "");
+  const next = d => { const x = day(d); x.setDate(x.getDate() + 1); return x.toISOString().slice(0, 10); };
+  const clean = t => String(t).replace(/[\\;,]/g, m => "\\" + m).replace(/\n/g, " ");
+  const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//KT Consulting//2027 funding calendar//EN", "CALSCALE:GREGORIAN", "X-WR-CALNAME:2027 NGO funding deadlines (KT Consulting)"];
+  events.filter(e => e.date && e.status !== "expected").forEach((e, i) => {
+    const url = e.url.startsWith("/") ? "https://ktconsulting.co" + e.url : e.url;
+    lines.push("BEGIN:VEVENT", `UID:kt-2027-${ymd(e.date)}-${i}@ktconsulting.co`, `DTSTAMP:${stamp}`, `DTSTART;VALUE=DATE:${ymd(e.date)}`, `DTEND;VALUE=DATE:${ymd(next(e.date))}`, `SUMMARY:${clean((e.status === "confirmed" ? "Deadline: " : "") + e.title)}`, `DESCRIPTION:${clean(e.funder + ". " + e.note + " " + url)}`, `URL:${url}`);
+    if (e.status === "confirmed") lines.push("BEGIN:VALARM", "TRIGGER:-P56D", "ACTION:DISPLAY", `DESCRIPTION:${clean("Start preparing: " + e.title)}`, "END:VALARM");
+    lines.push("END:VEVENT");
+  });
+  lines.push("END:VCALENDAR");
+  return lines.join("\r\n");
+}
+
+let all = EVENTS.slice();
+render(all);
+// Add any 2027 calls from the funding calls list (funding.json) that aren't already here.
+fetch("/funding.json").then(r => r.json()).then(calls => {
+  const known = new Set(all.map(e => e.url));
+  calls.filter(c => /^2027-/.test(c.deadline) && !known.has(c.url)).forEach(c => all.push({ date: c.deadline, status: "confirmed", prep: true, title: c.title, funder: c.funder, note: c.award && c.award !== "Not stated" ? c.award + "." : "", url: c.url }));
+  render(all);
+}).catch(() => {});
+document.getElementById("ics").addEventListener("click", e => {
+  e.preventDefault();
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([ics(all)], { type: "text/calendar" }));
+  a.download = "kt-consulting-2027-funding-calendar.ics";
+  a.click();
+});
+</script>
+<script data-goatcounter="https://ktconsulting.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
