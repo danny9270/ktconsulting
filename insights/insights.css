@@ -84,3 +84,6 @@ footer.site { border-top: 1px solid var(--line); background: var(--surface); fon
 footer.site a { color: inherit; }
 footer.site .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-block: 24px; }
 @media (max-width: 480px) { main { padding-block: 36px 48px; } }
+.sources { margin-top: 32px; font-size: .9rem; color: var(--muted, inherit); }
+.sources ol { padding-left: 1.2em; }
+.sources li { margin-bottom: 6px; }
