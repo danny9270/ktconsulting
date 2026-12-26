@@ -666,7 +666,8 @@ form.addEventListener("submit", async e => {
   btn.disabled = true;
   try {
     const res = await fetch("https://formsubmit.co/ajax/" + FORM_KEY, { method: "POST", headers: { "Accept": "application/json" }, body: new FormData(form) });
-    if (!res.ok) throw new Error(res.status);
+    const reply = await res.json().catch(() => ({}));
+    if (!res.ok || String(reply.success) !== "true") throw new Error(reply.message || res.status);
     form.reset();
     note.className = "sent";
     note.textContent = "Thanks, your message has been sent. Kelly will reply within two working days.";
@@ -693,7 +694,8 @@ wform.addEventListener("submit", async e => {
   btn.disabled = true;
   try {
     const res = await fetch("https://formsubmit.co/ajax/" + FORM_KEY, { method: "POST", headers: { "Accept": "application/json" }, body: new FormData(wform) });
-    if (!res.ok) throw new Error(res.status);
+    const reply = await res.json().catch(() => ({}));
+    if (!res.ok || String(reply.success) !== "true") throw new Error(reply.message || res.status);
     wform.reset();
     note.className = "sent";
     note.textContent = "Thanks, you're signed up. The next issue will reach you within two weeks.";
