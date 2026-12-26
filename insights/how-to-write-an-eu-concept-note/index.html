@@ -95,7 +95,7 @@
 </main>
 <footer class="site">
   <div class="wrap">
-    <span>© 2026 KT Consulting · <a class="em" href="/#contact">kelly [at] ktconsulting.co</a></span>
+    <span>© <span id="year">2026</span> KT Consulting · <a class="em" href="/#contact">kelly [at] ktconsulting.co</a></span>
     <a href="/#privacy">Privacy notice</a>
   </div>
 </footer>
@@ -103,6 +103,7 @@
 // The address is assembled here so it isn't sitting in the page for spam bots to collect.
 const EMAIL = ["kelly", "ktconsulting.co"].join("@");
 document.querySelectorAll("a.em").forEach(a => { a.textContent = EMAIL; a.href = "mailto:" + EMAIL; });
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 <script data-goatcounter="https://ktconsulting.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>

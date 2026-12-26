@@ -49,6 +49,12 @@
   </div>
   <div class="posts">
     <article class="post">
+      <span class="eyebrow">Democracy grants</span>
+      <h2><a href="/insights/applying-to-ned-what-to-get-right/">Applying to NED? What to get right before you submit</a></h2>
+      <p>NED's next deadlines are 27 January and 28 May 2027. Seven things to check before you submit, from eligibility to partner security.</p>
+      <span class="meta">26 December 2026 · 5 min read</span>
+    </article>
+    <article class="post">
       <span class="eyebrow">Proposal development</span>
       <h2><a href="/insights/how-to-write-an-eu-concept-note/">How to write an EU concept note that gets you to the full proposal</a></h2>
       <p>In a restricted EU call, the concept note decides whether you&#x27;re invited to write the full proposal. Here&#x27;s how to write one an evaluator can score highly.</p>
@@ -70,7 +76,7 @@
 </main>
 <footer class="site">
   <div class="wrap">
-    <span>© 2026 KT Consulting · <a class="em" href="/#contact">kelly [at] ktconsulting.co</a></span>
+    <span>© <span id="year">2026</span> KT Consulting · <a class="em" href="/#contact">kelly [at] ktconsulting.co</a></span>
     <a href="/#privacy">Privacy notice</a>
   </div>
 </footer>
@@ -78,6 +84,7 @@
 // The address is assembled here so it isn't sitting in the page for spam bots to collect.
 const EMAIL = ["kelly", "ktconsulting.co"].join("@");
 document.querySelectorAll("a.em").forEach(a => { a.textContent = EMAIL; a.href = "mailto:" + EMAIL; });
+document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 <script data-goatcounter="https://ktconsulting.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
