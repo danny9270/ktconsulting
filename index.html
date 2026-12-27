@@ -35,6 +35,7 @@ img { max-width: 100%; }
 :root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
 /* Layout: one-page site with a sticky top bar; four views (home, services, about, contact) swapped by nav, each a left-aligned column with an asymmetric two-track grid on wide screens. */
 :root {
+  color-scheme: light;
   --bg: #f5f0e6;
   --surface: #fffdf8;
   --ink: #1c2b28;
@@ -51,12 +52,6 @@ img { max-width: 100%; }
   --body: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
 }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #141a18; --surface: #1b2321; --ink: #ece7dc; --muted: #a7aea8; --line: #313b37; --brass: #c9a24a; --brass-ink: #d9b867; --band: #10302a;
-  --accent: #7cc4ad; --accent-ink: #0f1716; --mark: #3b3416; --mark-line: #c9a227; color-scheme: dark } }
-:root[data-theme="dark"] {
-  --bg: #141a18; --surface: #1b2321; --ink: #ece7dc; --muted: #a7aea8; --line: #313b37; --brass: #c9a24a; --brass-ink: #d9b867; --band: #10302a;
-  --accent: #7cc4ad; --accent-ink: #0f1716; --mark: #3b3416; --mark-line: #c9a227; color-scheme: dark }
 
 body { background: var(--bg); color: var(--ink); font: 17px/1.6 var(--body); }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
@@ -81,9 +76,6 @@ header .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-cont
 .brand { font: 600 1.3rem var(--display); color: var(--ink); text-decoration: none; display: flex; align-items: center; gap: 10px; }
 .brand .logo { width: 34px; height: 34px; display: block; }
 .brand .logo-dark { display: none; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .brand .logo-light { display: none; } :root:not([data-theme="light"]) .brand .logo-dark { display: block; } }
-:root[data-theme="dark"] .brand .logo-light { display: none; }
-:root[data-theme="dark"] .brand .logo-dark { display: block; }
 nav { display: flex; flex-wrap: wrap; gap: 4px; }
 nav a { text-decoration: none; color: var(--muted); font-weight: 600; font-size: 15px; padding: 6px 12px; border-radius: 4px; }
 nav a:hover { color: var(--ink); }
