@@ -13,7 +13,7 @@
     "deadline": "2027-01-22",
     "url": "https://www.gov.uk/international-development-funding/global-mine-action-programme-4-gmap4",
     "kelly_fit": "Kelly worked for MAG in Myanmar and managed a USD 1 million mine action project, so she knows the sector, the donors and the countries in this call.",
-    "checked": "2026-12-29",
+    "checked": "2026-12-31",
     "new": false
   },
   {
@@ -32,7 +32,7 @@
     "deadline": "2027-01-27",
     "url": "https://ned.org/apply-for-grant/en",
     "kelly_fit": "Kelly has managed NED-funded work as IRI's Resident Program Director in South-East Asia, so she knows what NED reviewers look for.",
-    "checked": "2026-12-29",
+    "checked": "2026-12-31",
     "new": false
   },
   {
@@ -50,7 +50,7 @@
     "deadline": "2027-01-29",
     "url": "https://www.eeas.europa.eu/delegations/philippines/2026-democracy-and-human-rights-call-proposals-philippines_en",
     "kelly_fit": "Kelly has managed EU-funded civil society grants at DanChurchAid and democracy and governance work at IRI in South-East Asia.",
-    "checked": "2026-12-29",
+    "checked": "2026-12-31",
     "new": false
   },
   {
@@ -68,8 +68,8 @@
     "deadline": "2027-01-29",
     "url": "https://www.eeas.europa.eu/delegations/uzbekistan/call-proposals-launched-support-civil-society-human-rights-and-democracy-uzbekistan-2026-2027_en",
     "kelly_fit": "Kelly has led human rights and democracy programming at IRI and managed EU-funded civil society grants at DanChurchAid.",
-    "checked": "2026-12-29",
-    "new": true
+    "checked": "2026-12-31",
+    "new": false
   },
   {
     "title": "IRTEQA call for proposals: strengthening the political transition in Syria",
@@ -86,8 +86,8 @@
     "deadline": "2027-01-25",
     "url": "https://www.neuanfang-syrien.de/en/giz-syria-irteqa-call-proposals-strengthening-political-transition-syria",
     "kelly_fit": "Kelly has run governance and civil society programmes in politically sensitive settings at IRI and DanChurchAid, including proposals with local partners.",
-    "checked": "2026-12-29",
-    "new": true
+    "checked": "2026-12-31",
+    "new": false
   },
   {
     "title": "Advancing women's participation in governance, peace and security in Zimbabwe III",
@@ -104,8 +104,8 @@
     "deadline": "2027-01-20",
     "url": "https://africa.unwomen.org/en/programme-implementation/2026/12/call-for-proposals-securing-gains-and-securing-rights-by-advancing-womens-participation-in-governance-peace-security-in-zimbabwe-iii",
     "kelly_fit": "Kelly combines governance programming at IRI with MEAL work for gender-based violence survivor services at Hagar.",
-    "checked": "2026-12-29",
-    "new": true
+    "checked": "2026-12-31",
+    "new": false
   },
   {
     "title": "Women's Peace and Humanitarian Fund call for Ukrainian CSOs",
@@ -122,7 +122,7 @@
     "deadline": "2027-01-29",
     "url": "https://ukraine.unwomen.org/en/stories/oholoshennya/2026/12/konkurs-proyektiv-dlya-hromadskykh-orhanizatsiy-vid-zhinochoho-fondu-myru-ta-humanitarnoyi-dopomohy-wphf",
     "kelly_fit": "Kelly has strengthened local partners' proposals and budgets across 30+ projects at DanChurchAid, and worked on humanitarian response.",
-    "checked": "2026-12-29",
-    "new": true
+    "checked": "2026-12-31",
+    "new": false
   }
 ]
